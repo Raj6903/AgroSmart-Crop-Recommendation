@@ -1,0 +1,13 @@
+# Virtual environment (large, and can be recreated)
+.venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Notebook temporary files
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.streamlit/secrets.toml
